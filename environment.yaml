@@ -1,0 +1,26 @@
+name: aws-rag-demo
+
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - fastapi
+  - uvicorn
+  - pydantic
+  - python-dotenv
+  - faiss-cpu
+  - fastapi
+  - uvicorn
+  
+  - pip:
+      - boto3
+      - sentence-transformers==2.7.0
+      - openai
+      - pypdf
+      - pdfminer.six
+      - tiktoken
